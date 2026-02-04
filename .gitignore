@@ -1,0 +1,28 @@
+*.csv
+*.pkl
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Model files
+*.pkl
+*.joblib
+
+# Datasets
+*.csv
+
+# Outputs
+outputs/
+predictions/
+models/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
